@@ -1,6 +1,6 @@
-### Hey, I'm Kuba (`@bytwine`)
+### Hey, I'm Kuba (`@bytwine`) 👋☺️
 
-Building tools, web apps, and experiments under **TwineLabs** — currently crafting the **Twine** ecosystem.
+Building tools, web apps, and experiments under **TwineLabs** — currently crafting the **Twine** ecosystem. 💎
 
 - **Now building:** `Twine` & private AI utilities
 - **Focus:** Web apps, AI interfaces, clean minimal design
